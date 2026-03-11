@@ -1,0 +1,28 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.local
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+ANTIGRAVITY_LOG.md
+ANTIGRAVITY_LOG.json
+*.log
+
+# Sample files (optional, remove if you want to keep them)
+sample_a.txt
+sample_b.txt

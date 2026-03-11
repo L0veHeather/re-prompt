@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+PyMuPDF
+imageio
+openai
+pydantic
+numpy
